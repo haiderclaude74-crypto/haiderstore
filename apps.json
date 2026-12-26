@@ -5,11 +5,12 @@
       "type": "game",
       "name": { "ar": "ليالي الابطال", "en": "Nights of Heroes" },
       "description": { "ar": "لعبة من تصميم حيدر كحيط", "en": "A game designed by Haider Kahit" },
-      "platform": "",
+      "platform": "Web",
       "version": "1.0",
-      "size": "0.84 MB",
+      "size": "",
       "icon": "",
-      "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/game1/game-with-voice-fixed.zip"
+      "play": true,
+      "url": "https://haiderk.vercel.app"
     }
   ]
 }
