@@ -3,23 +3,13 @@
   "items": [
     {
       "type": "game",
-      "name": { "ar": "لعبة تجريبية", "en": "Sample Game" },
-      "description": { "ar": "غيّر هذا الوصف بوصف لعبتك.", "en": "Replace this with your game's description." },
-      "platform": "Android",
+      "name": { "ar": "ليالي الابطال", "en": "Nights of Heroes" },
+      "description": { "ar": "لعبة من تصميم حيدر كحيط", "en": "A game designed by Haider Kahit" },
+      "platform": "",
       "version": "1.0",
-      "size": "",
+      "size": "0.84 MB",
       "icon": "",
-      "url": ""
-    },
-    {
-      "type": "app",
-      "name": { "ar": "تطبيق تجريبي", "en": "Sample App" },
-      "description": { "ar": "غيّر هذا الوصف بوصف تطبيقك.", "en": "Replace this with your app's description." },
-      "platform": "Windows",
-      "version": "1.0",
-      "size": "",
-      "icon": "",
-      "url": ""
+      "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/game1/game-with-voice-fixed.zip"
     }
   ]
 }
