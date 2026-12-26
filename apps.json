@@ -4,7 +4,7 @@
     {
       "type": "game",
       "name": { "ar": "ليالي الابطال", "en": "Nights of Heroes" },
-      "description": { "ar": "منصة الالعاب تدعم الاندرويد والايفون من تصميم حيدر كحيط", "en": "A gaming platform for Android and iPhone, designed by Haider Kahit" },
+      "description": { "ar": "منصة العاب تدعم الاندرويد والايفون من تصميم حيدر كحيط", "en": "A gaming platform for Android and iPhone, designed by Haider Kahit" },
       "platform": "Web",
       "version": "1.0",
       "size": "",
