@@ -19,12 +19,10 @@
       "platform": "Android",
       "version": "1.0",
       "size": "0.05 MB",
-      "icon": "apk1.jpg",
+      "icon": "",
       "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk1/MyTube.apk"
-    }
-  ]
-},
-{
+    },
+    {
       "type": "app",
       "name": { "ar": "كيبوردي", "en": "My Keyboard" },
       "description": { "ar": "لوحة مفاتيح من تصميم حيدر كحيط", "en": "A keyboard designed by Haider Kahit" },
@@ -33,4 +31,6 @@
       "size": "8.09 MB",
       "icon": "",
       "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk2/app-debug.apk"
+    }
+  ]
 }
