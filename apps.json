@@ -4,7 +4,7 @@
     {
       "type": "game",
       "name": { "ar": "ليالي الابطال", "en": "Nights of Heroes" },
-      "description": { "ar": "منصة الالعاب تعمل على الاندرويد والايفون من تصميم حيدر كحيط", "en": "A game designed by Haider Kahit" },
+      "description": { "ar": "لعبة من تصميم حيدر كحيط", "en": "A game designed by Haider Kahit" },
       "platform": "Web",
       "version": "1.0",
       "size": "",
@@ -15,7 +15,7 @@
     {
       "type": "app",
       "name": { "ar": "MyTube", "en": "MyTube" },
-      "description": { "ar": "تطبيق يوتيوب يحجب الاعلانات من تصميم حيدر كحيط", "en": "An app designed by Haider Kahit" },
+      "description": { "ar": "تطبيق من تصميم حيدر كحيط", "en": "An app designed by Haider Kahit" },
       "platform": "Android",
       "version": "1.0",
       "size": "0.05 MB",
@@ -31,6 +31,16 @@
       "size": "8.09 MB",
       "icon": "apk2.jpg",
       "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk2/app-debug.apk"
+    },
+    {
+      "type": "app",
+      "name": { "ar": "حاجب الإعلانات", "en": "Ad Shield" },
+      "description": { "ar": "تطبيق لحجب الإعلانات", "en": "An app that blocks ads" },
+      "platform": "Android",
+      "version": "1.7",
+      "size": "0.76 MB",
+      "icon": "apk3.png",
+      "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk3/AdBlock_1.7.apk"
     }
   ]
 }
