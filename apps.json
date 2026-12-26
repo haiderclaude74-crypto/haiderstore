@@ -35,7 +35,7 @@
     {
       "type": "app",
       "name": { "ar": "حاجب الإعلانات", "en": "Ad Shield" },
-      "description": { "ar": "تطبيق لحجب الإعلانات", "en": "An app that blocks ads" },
+      "description": { "ar": " تطبيق لحجب الإعلانات من تصميم حيدر كحيط ", "en": "An app that blocks ads" },
       "platform": "Android",
       "version": "1.7",
       "size": "0.76 MB",
