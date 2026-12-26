@@ -1,6 +1,6 @@
 const UI = {
-  ar: { dir:'rtl', credit:'✦ تعديل وتصميم حيدر كحيط ✦', other:'English', search:'ابحث عن لعبة أو تطبيق...', all:'الكل', games:'الألعاب', apps:'التطبيقات', game:'لعبة', app:'تطبيق', download:'⬇ تحميل', soon:'قريباً', version:'الإصدار', empty:'ماكو نتائج', footer:'◆ صُنع بواسطتي ◆', error:'صار خطأ بقراءة apps.json، تأكد من الفواصل والأقواس.' },
-  en: { dir:'ltr', credit:'✦ Edited & designed by Haider Kahit ✦', other:'العربية', search:'Search games and apps...', all:'All', games:'Games', apps:'Apps', game:'Game', app:'App', download:'⬇ Download', soon:'Coming soon', version:'Version', empty:'No results', footer:'◆ Made by me ◆', error:'Could not read apps.json. Check the commas and brackets.' }
+  ar: { dir:'rtl', credit:'✦ تعديل وتصميم حيدر كحيط ✦', other:'English', search:'ابحث عن لعبة أو تطبيق...', all:'الكل', games:'الألعاب', apps:'التطبيقات', game:'لعبة', app:'تطبيق', download:'⬇ تحميل', play:'▶ العب الآن', soon:'قريباً', version:'الإصدار', empty:'ماكو نتائج', footer:'◆ صُنع بواسطتي ◆', error:'صار خطأ بقراءة apps.json، تأكد من الفواصل والأقواس.' },
+  en: { dir:'ltr', credit:'✦ Edited & designed by Haider Kahit ✦', other:'العربية', search:'Search games and apps...', all:'All', games:'Games', apps:'Apps', game:'Game', app:'App', download:'⬇ Download', play:'▶ Play now', soon:'Coming soon', version:'Version', empty:'No results', footer:'◆ Made by me ◆', error:'Could not read apps.json. Check the commas and brackets.' }
 };
 const $ = id => document.getElementById(id);
 let data = null, type = 'all', lang = 'ar';
@@ -37,8 +37,8 @@ function render() {
     const card = el('article');
     card.style.animationDelay = n * 0.1 + 's';
     const meta = [i.platform, i.version && t.version + ' ' + i.version, i.size].filter(Boolean).join(' • ');
-    const btn = el('a', 'download', i.url ? t.download : t.soon);
-    if (i.url) btn.href = i.url; else btn.classList.add('off');
+    const btn = el('a', 'download', i.url ? (i.play ? t.play : t.download) : t.soon);
+    if (i.url) { btn.href = i.url; if (i.play) { btn.target = '_blank'; btn.rel = 'noopener'; } } else btn.classList.add('off');
     card.append(icon(i), el('span', 'tag', t[i.type]), el('h2', 'shine', tr(i.name)),
       el('p', 'meta', meta), el('p', '', tr(i.description)), btn);
     return card;
