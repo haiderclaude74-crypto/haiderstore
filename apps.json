@@ -15,7 +15,7 @@
     {
       "type": "app",
       "name": { "ar": "MyTube", "en": "MyTube" },
-      "description": { "ar": "تطبيق يوتيوب معدل  من تصميم حيدر كحيط", "en": "An app designed by Haider Kahit" },
+      "description": { "ar": "تطبيق مشاهده  من تصميم حيدر كحيط", "en": "An app designed by Haider Kahit" },
       "platform": "Android",
       "version": "1.0",
       "size": "0.05 MB",
