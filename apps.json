@@ -3,7 +3,7 @@
   "items": [
     {
       "type": "game",
-      "name": { "ar": "ليالي الابطال", "en": "Nights of Heroes" },
+      "name": { "ar": "ليالي الابطال", "en": "A gaming platform for Android and iPhone, designed by Haider Kahit" },
       "description": { "ar": "منصة الالعاب تدعم الاندرويد والايفون  من تصميم حيدر كحيط", "en": "A game designed by Haider Kahit" },
       "platform": "Web",
       "version": "1.0",
@@ -35,7 +35,7 @@
     {
       "type": "app",
       "name": { "ar": "حاجب الإعلانات", "en": "Ad Shield" },
-      "description": { "ar": " تطبيق لحجب الإعلانات من تصميم حيدر كحيط ", "en": "An app that blocks ads" },
+      "description": { "ar": " تطبيق لحجب الإعلانات من تصميم حيدر كحيط ", "en": "An ad blocker designed by Haider Kahit" },
       "platform": "Android",
       "version": "1.7",
       "size": "0.76 MB",
