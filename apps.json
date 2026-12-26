@@ -1,0 +1,25 @@
+{
+  "intro": { "ar": "ألعاب وتطبيقات من تصميمي، حمّلها مجاناً", "en": "Games and apps I designed, free to download" },
+  "items": [
+    {
+      "type": "game",
+      "name": { "ar": "لعبة تجريبية", "en": "Sample Game" },
+      "description": { "ar": "غيّر هذا الوصف بوصف لعبتك.", "en": "Replace this with your game's description." },
+      "platform": "Android",
+      "version": "1.0",
+      "size": "",
+      "icon": "",
+      "url": ""
+    },
+    {
+      "type": "app",
+      "name": { "ar": "تطبيق تجريبي", "en": "Sample App" },
+      "description": { "ar": "غيّر هذا الوصف بوصف تطبيقك.", "en": "Replace this with your app's description." },
+      "platform": "Windows",
+      "version": "1.0",
+      "size": "",
+      "icon": "",
+      "url": ""
+    }
+  ]
+}

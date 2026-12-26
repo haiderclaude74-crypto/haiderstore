@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ألعاب وتطبيقات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="credit"><span data-i="credit"></span></div>
+<div class="top">
+  <span class="logo">◆</span>
+  <button id="lang" type="button">English</button>
+</div>
+<header>
+  <div class="gem" aria-hidden="true"><i></i><i></i><i></i><b>◆</b></div>
+  <p id="site-intro"></p>
+  <input id="search" type="search">
+  <nav>
+    <button data-type="all" data-i="all" class="active"></button>
+    <button data-type="game" data-i="games"></button>
+    <button data-type="app" data-i="apps"></button>
+  </nav>
+</header>
+<main id="list"></main>
+<p id="empty" data-i="empty" hidden></p>
+<footer data-i="footer"></footer>
+<script src="app.js"></script>
+</body>
+</html>
