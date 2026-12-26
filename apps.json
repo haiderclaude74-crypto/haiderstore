@@ -15,7 +15,7 @@
     {
       "type": "app",
       "name": { "ar": "MyTube", "en": "MyTube" },
-      "description": { "ar": "تطبيق مشاهده  من تصميم حيدر كحيط", "en": "An app designed by Haider Kahit" },
+      "description": { "ar": "تطبيق مشاهدة من تصميم حيدر كحيط", "en": "A viewing app designed by Haider Kahit" },
       "platform": "Android",
       "version": "1.0",
       "size": "0.05 MB",
@@ -35,7 +35,7 @@
     {
       "type": "app",
       "name": { "ar": "حاجب الإعلانات", "en": "Ad Shield" },
-      "description": { "ar": " تطبيق لحجب الإعلانات من تصميم حيدر كحيط ", "en": "An ad blocker designed by Haider Kahit" },
+      "description": { "ar": "تطبيق لحجب الإعلانات من تصميم حيدر كحيط", "en": "An ad blocker designed by Haider Kahit" },
       "platform": "Android",
       "version": "1.7",
       "size": "0.76 MB",
