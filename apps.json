@@ -11,6 +11,16 @@
       "icon": "game1.jpg",
       "play": true,
       "url": "https://haiderk.vercel.app"
+    },
+    {
+      "type": "app",
+      "name": { "ar": "MyTube", "en": "MyTube" },
+      "description": { "ar": "تطبيق من تصميم حيدر كحيط", "en": "An app designed by Haider Kahit" },
+      "platform": "Android",
+      "version": "1.0",
+      "size": "0.05 MB",
+      "icon": "",
+      "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk1/MyTube.apk"
     }
   ]
 }
