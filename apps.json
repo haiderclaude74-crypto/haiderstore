@@ -15,7 +15,7 @@
     {
       "type": "app",
       "name": { "ar": "MyTube", "en": "MyTube" },
-      "description": { "ar": "تطبيق مشاهدة للهواتف وشاشات التلفاز من تصميم حيدر كحيط", "en": "A viewing app designed by Haider Kahit" },
+      "description": { "ar": "تطبيق مشاهدة وتنزيل للهواتف وشاشات التلفاز من تصميم حيدر كحيط", "en": "A viewing app designed by Haider Kahit" },
       "platform": "Android",
       "version": "1.0",
       "size": "0.05 MB",
