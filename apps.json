@@ -41,6 +41,16 @@
       "size": "0.76 MB",
       "icon": "apk3.png",
       "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk3/AdBlock_1.7.apk"
+    },
+    {
+      "type": "app",
+      "name": { "ar": "منزّل المقاطع", "en": "Downloader" },
+      "description": { "ar": "تطبيق لتنزيل المقاطع والصور بدون علامة مائية من تصميم حيدر كحيط", "en": "A watermark-free video and photo downloader designed by Haider Kahit" },
+      "platform": "Android",
+      "version": "1.0",
+      "size": "63.48 MB",
+      "icon": "apk4.png",
+      "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk4/app.apk"
     }
   ]
 }
