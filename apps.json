@@ -51,6 +51,16 @@
       "size": "63.48 MB",
       "icon": "apk4.png",
       "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk4/app.apk"
+    },
+    {
+      "type": "app",
+      "name": { "ar": "دراما الآن", "en": "Drama Now" },
+      "description": { "ar": "تطبيق لمشاهدة المسلسلات للهواتف وشاشات التلفاز من تصميم حيدر كحيط", "en": "A series viewing app for phones and TVs, designed by Haider Kahit" },
+      "platform": "Android",
+      "version": "3.11",
+      "size": "1.14 MB",
+      "icon": "apk5.png",
+      "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk5/DramaNow.apk"
     }
   ]
 }
