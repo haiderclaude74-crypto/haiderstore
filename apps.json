@@ -61,6 +61,16 @@
       "size": "1.14 MB",
       "icon": "apk5.png",
       "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk5/DramaNow.apk"
+    },
+    {
+      "type": "app",
+      "name": { "ar": "حاسبة الدومنا", "en": "Domino Score" },
+      "description": { "ar": "تطبيق لحساب نقاط الدومنا من تصميم حيدر كحيط", "en": "A domino score calculator designed by Haider Kahit" },
+      "platform": "Android",
+      "version": "1.0",
+      "size": "0.01 MB",
+      "icon": "apk6.png",
+      "url": "https://github.com/haiderclaude74-crypto/haiderstore/releases/download/apk6/domino.apk"
     }
   ]
 }
